@@ -1,0 +1,228 @@
+{
+  "main": {
+    "id": "bd7ba580f4ff18e9",
+    "type": "split",
+    "children": [
+      {
+        "id": "10d08cf2b576b000",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "430667eb8dce3c98",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Gameplay/Gameplay e Cenários.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Gameplay e Cenários"
+            }
+          },
+          {
+            "id": "e59de1782fd490cd",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Home.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Home"
+            }
+          }
+        ],
+        "currentTab": 1
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "13b8d7e860464f56",
+    "type": "split",
+    "children": [
+      {
+        "id": "2b7f493ca1e71a0b",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "784896d132b44baa",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "92d993892e2e711b",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "c5260d6e91e1aeaa",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "8f17736cc2257e44",
+    "type": "split",
+    "children": [
+      {
+        "id": "9b9acce85b6713e8",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "0a4869945bfbbc82",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Home.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for Home"
+            }
+          },
+          {
+            "id": "ce8b304303743462",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Home.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from Home"
+            }
+          },
+          {
+            "id": "3adc4c00479ace51",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "405f03a7c6ae966a",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "64bfeef2063a3d2c",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Home.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of Home"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "e59de1782fd490cd",
+  "lastOpenFiles": [
+    "_Sidebar.md",
+    "Enredo/História e Temática.md",
+    "Artes/Inspirações, Concepts e Referencias.canvas",
+    "Artes/Guia de Direção de Arte.md",
+    "Artes/Assets/Assets dos Inimigos.canvas",
+    "Artes/Assets/Pngs/Pasted image 20260502213042.png",
+    "Artes/Assets/Pngs/Pasted image 20260502213032.png",
+    "Artes/Assets/Pngs/Pasted image 20260502212813.png",
+    "Artes/Assets/Pngs/Pasted image 20260502212627.png",
+    "Artes/Assets/Pngs/Pasted image 20260502212437.png",
+    "Artes/Assets/Pngs/Pasted image 20260502214606.png",
+    "Artes/Assets/Pngs/Pasted image 20260502213104.png",
+    "Gameplay/Gameplay e Cenários.md",
+    "Gameplay/Inimigos.md",
+    "Home.md",
+    "Gameplay",
+    "Enredo/Breakrot.md",
+    "Enredo",
+    "Artes/Assets/Pngs/Pasted image 20260502215608.png",
+    "Artes/Assets/Pngs/Pasted image 20260502215509.png",
+    "Artes/Assets/Pngs/Pasted image 20260502215109.png",
+    "Artes/Assets/Pngs",
+    "Artes/Assets",
+    "Artes"
+  ]
+}
