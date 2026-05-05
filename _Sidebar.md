@@ -3,12 +3,11 @@
 ---
 
 #### 🎨 [Artes](./Artes)
-* [[Artes/Guia-de-Direcao-de-Arte|Guia de Direção de Arte]]
-* [[Artes/Inimigos|Referências de Inimigos]]
-
+* [[Artes/Guia de Direção de Arte]]
+- [[Inspirações, Concepts e Referencias.canvas]]
 #### 📝 [Enredo](./Enredo)
-* [[Enredo/Lore|História Principal]]
-* [[Enredo/Personagens|Personagens]]
+* [[Breakrot]]
+* [[História e Temática]]
 
 #### 🎮 [Gameplay](./Gameplay)
 * [[Gameplay/Mecanicas|Mecanicas Principais]]

@@ -11,32 +11,20 @@
             "id": "430667eb8dce3c98",
             "type": "leaf",
             "state": {
-              "type": "markdown",
+              "type": "canvas",
               "state": {
-                "file": "Gameplay/Gameplay e Cenários.md",
-                "mode": "source",
-                "source": false
+                "file": "Artes/Inspirações, Concepts e Referencias.canvas",
+                "viewState": {
+                  "x": -11.086140119691947,
+                  "y": -700.7604471859331,
+                  "zoom": -2.4206537775998047
+                }
               },
-              "icon": "lucide-file",
-              "title": "Gameplay e Cenários"
-            }
-          },
-          {
-            "id": "e59de1782fd490cd",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Home.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Home"
+              "icon": "lucide-layout-dashboard",
+              "title": "Inspirações, Concepts e Referencias"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -109,7 +97,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Home.md",
+                "file": "Artes/Inspirações, Concepts e Referencias.canvas",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -119,7 +107,7 @@
                 "unlinkedCollapsed": true
               },
               "icon": "links-coming-in",
-              "title": "Backlinks for Home"
+              "title": "Backlinks for Inspirações, Concepts e Referencias"
             }
           },
           {
@@ -128,12 +116,12 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Home.md",
+                "file": "Artes/Inspirações, Concepts e Referencias.canvas",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
               "icon": "links-going-out",
-              "title": "Outgoing links from Home"
+              "title": "Outgoing links from Inspirações, Concepts e Referencias"
             }
           },
           {
@@ -171,13 +159,13 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Home.md",
+                "file": "Artes/Inspirações, Concepts e Referencias.canvas",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "Outline of Home"
+              "title": "Outline of Inspirações, Concepts e Referencias"
             }
           }
         ]
@@ -198,29 +186,31 @@
       "bases:Create new base": false
     }
   },
-  "active": "e59de1782fd490cd",
+  "active": "430667eb8dce3c98",
   "lastOpenFiles": [
-    "_Sidebar.md",
-    "Enredo/História e Temática.md",
-    "Artes/Inspirações, Concepts e Referencias.canvas",
-    "Artes/Guia de Direção de Arte.md",
     "Artes/Assets/Assets dos Inimigos.canvas",
-    "Artes/Assets/Pngs/Pasted image 20260502213042.png",
+    "Artes/Inspirações, Concepts e Referencias.canvas",
     "Artes/Assets/Pngs/Pasted image 20260502213032.png",
+    "Artes/Assets/Pngs/Pasted image 20260502214549.png",
+    "Artes/Assets/Pngs/Pasted image 20260502214632.png",
+    "Enredo/História e Temática.md",
+    "_Sidebar.md",
+    "Enredo/Breakrot.md",
+    "Artes/Inimigos.md",
+    "Artes/Guia de Direção de Arte.md",
+    "Artes/Guia-de-Direcao-de-Arte.md",
+    "Gameplay/Gameplay e Cenários.md",
+    "Gameplay/Inimigos.md",
+    "Home.md",
+    "Artes/Assets/Pngs/Pasted image 20260502213042.png",
     "Artes/Assets/Pngs/Pasted image 20260502212813.png",
     "Artes/Assets/Pngs/Pasted image 20260502212627.png",
     "Artes/Assets/Pngs/Pasted image 20260502212437.png",
     "Artes/Assets/Pngs/Pasted image 20260502214606.png",
     "Artes/Assets/Pngs/Pasted image 20260502213104.png",
-    "Gameplay/Gameplay e Cenários.md",
-    "Gameplay/Inimigos.md",
-    "Home.md",
     "Gameplay",
-    "Enredo/Breakrot.md",
     "Enredo",
     "Artes/Assets/Pngs/Pasted image 20260502215608.png",
-    "Artes/Assets/Pngs/Pasted image 20260502215509.png",
-    "Artes/Assets/Pngs/Pasted image 20260502215109.png",
     "Artes/Assets/Pngs",
     "Artes/Assets",
     "Artes"
