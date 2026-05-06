@@ -11,17 +11,14 @@
             "id": "430667eb8dce3c98",
             "type": "leaf",
             "state": {
-              "type": "canvas",
+              "type": "markdown",
               "state": {
-                "file": "Artes/Inspirações, Concepts e Referencias.canvas",
-                "viewState": {
-                  "x": -11.086140119691947,
-                  "y": -700.7604471859331,
-                  "zoom": -2.4206537775998047
-                }
+                "file": "Gameplay/Inimigos.md",
+                "mode": "source",
+                "source": false
               },
-              "icon": "lucide-layout-dashboard",
-              "title": "Inspirações, Concepts e Referencias"
+              "icon": "lucide-file",
+              "title": "Inimigos"
             }
           }
         ]
@@ -97,7 +94,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Artes/Inspirações, Concepts e Referencias.canvas",
+                "file": "Gameplay/Inimigos.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -107,7 +104,7 @@
                 "unlinkedCollapsed": true
               },
               "icon": "links-coming-in",
-              "title": "Backlinks for Inspirações, Concepts e Referencias"
+              "title": "Backlinks for Inimigos"
             }
           },
           {
@@ -116,12 +113,12 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Artes/Inspirações, Concepts e Referencias.canvas",
+                "file": "Gameplay/Inimigos.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
               "icon": "links-going-out",
-              "title": "Outgoing links from Inspirações, Concepts e Referencias"
+              "title": "Outgoing links from Inimigos"
             }
           },
           {
@@ -159,13 +156,13 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Artes/Inspirações, Concepts e Referencias.canvas",
+                "file": "Gameplay/Inimigos.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "Outline of Inspirações, Concepts e Referencias"
+              "title": "Outline of Inimigos"
             }
           }
         ]
@@ -188,29 +185,29 @@
   },
   "active": "430667eb8dce3c98",
   "lastOpenFiles": [
-    "Artes/Assets/Assets dos Inimigos.canvas",
-    "Artes/Inspirações, Concepts e Referencias.canvas",
-    "Artes/Assets/Pngs/Pasted image 20260502213032.png",
-    "Artes/Assets/Pngs/Pasted image 20260502214549.png",
-    "Artes/Assets/Pngs/Pasted image 20260502214632.png",
-    "Enredo/História e Temática.md",
+    "Gameplay/Gameplay-e-Cenários.md",
+    "Home.md",
+    "Artes/Assets/Assets-dos-Inimigos.canvas",
+    "Artes/Assets/Pngs/Pasted_image_20260502215509.png",
+    "Artes/Assets/Pngs/Pasted_image_20260502215109.png",
+    "Artes/Assets/Pngs/Pasted_image_20260502215042.png",
+    "Artes/Assets/Pngs/Pasted_image_20260502215008.png",
+    "Artes/Assets/Pngs/Pasted_image_20260502214922.png",
+    "Artes/Assets/Pngs/Pasted_image_20260502214651.png",
+    "Artes/Assets/Pngs/Pasted_image_20260502214632.png",
+    "Artes/Assets/Pngs/Pasted_image_20260502214606.png",
+    "Artes/Assets/Pngs/Pasted_image_20260502214549.png",
+    "Artes/Assets/Pngs/Pasted_image_20260502215608.png",
+    "Gameplay/Inimigos.md",
     "_Sidebar.md",
     "Enredo/Breakrot.md",
+    "Enredo/História-e-Temática.md",
+    "Artes/Inspirações-Concepts-e-Referencias.canvas",
     "Artes/Inimigos.md",
-    "Artes/Guia de Direção de Arte.md",
+    "Artes/Guia-de-Direção-de-Arte.md",
     "Artes/Guia-de-Direcao-de-Arte.md",
-    "Gameplay/Gameplay e Cenários.md",
-    "Gameplay/Inimigos.md",
-    "Home.md",
-    "Artes/Assets/Pngs/Pasted image 20260502213042.png",
-    "Artes/Assets/Pngs/Pasted image 20260502212813.png",
-    "Artes/Assets/Pngs/Pasted image 20260502212627.png",
-    "Artes/Assets/Pngs/Pasted image 20260502212437.png",
-    "Artes/Assets/Pngs/Pasted image 20260502214606.png",
-    "Artes/Assets/Pngs/Pasted image 20260502213104.png",
     "Gameplay",
     "Enredo",
-    "Artes/Assets/Pngs/Pasted image 20260502215608.png",
     "Artes/Assets/Pngs",
     "Artes/Assets",
     "Artes"

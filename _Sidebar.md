@@ -3,11 +3,11 @@
 ---
 
 #### 🎨 [Artes](./Artes)
-* [[Artes/Guia de Direção de Arte]]
-- [[Inspirações, Concepts e Referencias.canvas]]
+* [[Guia-de-Direção-de-Arte]]
+- [[Inspirações-Concepts-e-Referencias.canvas]]
 #### 📝 [Enredo](./Enredo)
 * [[Breakrot]]
-* [[História e Temática]]
+* [[História-e-Temática]]
 
 #### 🎮 [Gameplay](./Gameplay)
 * [[Gameplay/Mecanicas|Mecanicas Principais]]

@@ -31,7 +31,7 @@ Todos os Inimigos do jogo são inspirados nos meme dos Brainrots, que ganharam p
 - Encontraria esse chefe no final da terceira fase
 - A luta se passa no espaço e o boss usaria as mãos fazendo movimentos de cima a baixo (six seven), raios lazer vindos dos olhos
 
-## Assets dos Inimigos: [Assets dos Inimigos.canvas]
+## Assets dos Inimigos: [Assets-dos-Inimigos.canvas]
 
 ## Para os Desenvolvedores:
 ###### Mecânicas a serem desenvolvidas:
