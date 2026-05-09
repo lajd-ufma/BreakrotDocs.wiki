@@ -10,8 +10,8 @@
 * [[História-e-Temática]]
 
 #### 🎮 [Gameplay](./Gameplay)
-* [[Gameplay/Mecanicas|Mecanicas Principais]]
-* [[Gameplay/Cenarios|Gameplay e Cenários]]
+* [[Gameplay-e-Cenários|Gameplay e Cenários]]
+* [[Inimigos|Inimigos]]
 
 ---
 [[Home|🏠 Início]]
