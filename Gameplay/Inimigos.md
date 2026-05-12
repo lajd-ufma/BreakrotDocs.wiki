@@ -8,24 +8,24 @@ Todos os Inimigos do jogo são inspirados nos meme dos Brainrots, que ganharam p
 - Parece um taco de basebol ambulante com membros e expressões faciais usando outro taco de basebol como arma
 
 ##### Inimigo com Maior Alcance(Brr Brr Patapim)
-inimigo com velocidade um pouco mais baixa que o padrão
--inimigo com range alto
--seus ataques são chutes com seus pés gigantes
--cada chute tem um cooldown de prepação
--cada chute tira muita vida e lança o jogador na direção onde tomou o chute
--cara de macaco narigudo de braços finos, pés astronomicamente grandes e com o corpo todo coberto por pelo verde
+- inimigo com velocidade um pouco mais baixa que o padrão
+- inimigo com range alto
+- seus ataques são chutes com seus pés gigantes
+- cada chute tem um cooldown de prepação
+- cada chute tira muita vida e lança o jogador na direção onde tomou o chute
+- cara de macaco narigudo de braços finos, pés astronomicamente grandes e com o corpo todo coberto por pelo verde
 
 
 ##### Inimigo Rápido que Desvia(Cappuccino Assassino)
--inimigo com velocidade padrão mas quando da o dash é o mais rapido
--pra desviar ele poderia dar um dash na direção do player e enquanto ele da esse dash fica invulnerável
--um copo de café ninja com faixa preta na cabeça e uma katana em cada mão
+- inimigo com velocidade padrão mas quando da o dash é o mais rapido
+- pra desviar ele poderia dar um dash na direção do player e enquanto ele da esse dash fica invulnerável
+- um copo de café ninja com faixa preta na cabeça e uma katana em cada mão
 
 ##### Inimigo Que da agarrão enquanto os outro batem(Trippi Troppi)
--inimigo lento
--mais vida que os outros
--hitbox maior pra ser acertado com mais facilidade e pra ter um alcance maior ja que ele apenas agarra o player enquanto os outros inimigos batem
--um bixo com corpo grade de urso mas com cabeça de peixe
+- inimigo lento
+- mais vida que os outros
+- hitbox maior pra ser acertado com mais facilidade e pra ter um alcance maior ja que ele apenas agarra o player enquanto os outros inimigos batem
+- um bixo com corpo grade de urso mas com cabeça de peixe
 ##### Tralalero Tralala
 - Inimigo Básico
 - Hit box menor que a comum, tornando mais dificil de ser acertado além de ser mais rápido
