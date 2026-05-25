@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "_Sidebar.md",
+                "file": "Enredo/História-e-Temática.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "_Sidebar"
+              "title": "História-e-Temática"
             }
           }
         ]
@@ -44,7 +44,7 @@
                 "autoReveal": false
               },
               "icon": "lucide-folder-closed",
-              "title": "Files"
+              "title": "Explorador de arquivos"
             }
           },
           {
@@ -94,7 +94,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Home.md",
+                "file": "Enredo/História-e-Temática.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -104,7 +104,7 @@
                 "unlinkedCollapsed": true
               },
               "icon": "links-coming-in",
-              "title": "Backlinks for Home"
+              "title": "Links inversos para História-e-Temática"
             }
           },
           {
@@ -169,30 +169,29 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300,
-    "collapsed": true
+    "width": 300
   },
   "left-ribbon": {
     "hiddenItems": {
-      "switcher:Open quick switcher": false,
-      "graph:Open graph view": false,
-      "canvas:Create new canvas": false,
-      "daily-notes:Open today's daily note": false,
-      "templates:Insert template": false,
-      "command-palette:Open command palette": false,
-      "bases:Create new base": false
+      "switcher:Abrir a troca rápida": false,
+      "graph:Abrir visualização em gráfico": false,
+      "canvas:Criar novo canvas": false,
+      "daily-notes:Abrir a nota de hoje": false,
+      "templates:Inserir modelo": false,
+      "command-palette:Abrir paleta de comandos": false,
+      "bases:Criar nova base": false
     }
   },
   "active": "e0ac3e861a2688dd",
   "lastOpenFiles": [
+    "Artes/Inspirações-Concepts-e-Referencias.canvas",
+    "Artes/Guia-de-Direção-de-Arte.md",
     "Gameplay/Gameplay-e-Cenários.md",
     "Gameplay/Inimigos.md",
     "Enredo/História-e-Temática.md",
     "Enredo/Breakrot.md",
-    "Artes/Inspirações-Concepts-e-Referencias.canvas",
     "Home.md",
     "_Sidebar.md",
-    "Artes/Guia-de-Direção-de-Arte.md",
     "Gameplay/Cenarios.md",
     "Gameplay/Mecanicas.md",
     "Artes/Assets/Assets-dos-Inimigos.canvas",
